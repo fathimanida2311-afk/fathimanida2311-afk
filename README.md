@@ -1,4 +1,4 @@
-### Hi, I'm Fathima 👋
+### Hi, I'm Fathima Nida M 👋
 
 AI engineer in Dubai. I build LLM applications that answer from real documents, cite their sources and get tested before they ship.
 
