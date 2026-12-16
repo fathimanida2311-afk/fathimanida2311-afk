@@ -10,7 +10,7 @@ AI engineer in Dubai. I build LLM applications that answer from real documents, 
 |---|---|---|
 | [**Daleel AI**](https://github.com/fathimanida2311-afk/Daleel-AI) · [live](https://daleel-ai-mu.vercel.app) | RAG assistant for Dubai residents: answers on rent, traffic fines and residency from 9 official government documents, with page citations. Refuses out-of-scope questions; 20/20 on its evaluation set. | React, Supabase pgvector, Edge Functions, n8n, Gemini |
 | [**LeadFlow AI**](https://github.com/fathimanida2311-afk/leadflow-ai) | Classifies inbound leads with Gemini, filters spam, syncs real leads to HubSpot and alerts sales by Gmail, with retries and an error workflow. | n8n, Gemini, HubSpot, Gmail API |
-| **TruePresence** (IBM internship, team of 4) | Face recognition attendance with multi-layer anti-spoofing; 25–30 FPS on a CPU, rejected all 7 attack types tested. | OpenCV, dlib, YOLOv8, ONNX Runtime, FastAPI, PyQt6 |
+| **TruePresence** (IBM internship, team of 4) | Face recognition attendance with multi-layer anti-spoofing. I built the PyQt6 desktop front end; 25–30 FPS on a CPU, rejected all 7 attack types tested. | OpenCV, dlib, YOLOv8, ONNX Runtime, FastAPI, PyQt6 |
 
 #### Tools I use
 
